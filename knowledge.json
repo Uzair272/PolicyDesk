@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Standard returns",
+    "document": "Northline Supply · Returns policy §1",
+    "kind": "shop",
+    "keywords": "return send back days unused unopened package refund délai retour retourner article",
+    "text": "Unused items can be returned within 30 calendar days of delivery. Keep the original packaging and include the order number. Standard returns use the return address shown in the order confirmation; return postage is paid by the customer."
+  },
+  {
+    "title": "Damaged or wrong items",
+    "document": "Northline Supply · Returns policy §2",
+    "kind": "shop",
+    "keywords": "damaged damage broken cracked defective incorrect wrong replacement return photo shipment cassé abîmé endommagé",
+    "text": "If an item arrives damaged or incorrect, contact customer support within 7 calendar days of delivery using the contact link in your order email. Include your order number and a clear photo. Once verified, return shipping is free. Do not send the item back until support confirms the instructions."
+  },
+  {
+    "title": "Personalized returns",
+    "document": "Northline Supply · Returns policy §3",
+    "kind": "shop",
+    "keywords": "engraved personalized customized monogram gifts exceptions return personnalisé gravé",
+    "text": "Personalized or engraved items are not eligible for standard change-of-mind returns. If they arrive damaged or incorrect, the damaged-or-wrong-item policy still applies."
+  },
+  {
+    "title": "Refund processing",
+    "document": "Northline Supply · Payments policy §2",
+    "kind": "shop",
+    "keywords": "refund reimbursement bank credit payment timing money back wait remboursement délai",
+    "text": "Approved refunds are issued to the original payment method within 5 business days of inspection. The bank may take another 2–5 business days to display the refund."
+  },
+  {
+    "title": "Delivery areas and cost",
+    "document": "Northline Supply · Delivery policy §1",
+    "kind": "shop",
+    "keywords": "countries shipping mainland international overseas locations Germany France price cost fee free threshold livraison allemagne frais",
+    "text": "Northline Supply delivers only to mainland France and Germany. Standard delivery costs €4.90 in France and €7.90 in Germany. The fee is waived for orders of €60 or more before shipping charges in either region."
+  },
+  {
+    "title": "Standard shipping and tracking",
+    "document": "Northline Supply · Delivery policy §2",
+    "kind": "shop",
+    "keywords": "ship package parcel transit delivery days speed tracking dispatched France Germany when long délai livraison suivi",
+    "text": "After dispatch, standard delivery takes 3–5 business days in mainland France and 5–8 business days in Germany. The tracking link is sent by email at dispatch. PolicyDesk cannot look up a particular parcel."
+  },
+  {
+    "title": "Order changes and cancellations",
+    "document": "Northline Supply · Orders policy §1",
+    "kind": "shop",
+    "keywords": "change edit cancel order address dispatched packing modify annuler changer commande",
+    "text": "Contact support using the link in your order email to request a change, address correction, or cancellation before dispatch. After dispatch, the order cannot be changed or cancelled. Eligible unused items may still be returned under the standard return policy."
+  },
+  {
+    "title": "Accepted payments",
+    "document": "Northline Supply · Payments policy §1",
+    "kind": "shop",
+    "keywords": "card mastercard visa apple pay paypal transfer payment cash checkout paiement carte",
+    "text": "Northline Supply accepts Visa, Mastercard, and Apple Pay. Cash on delivery, PayPal and bank transfer are not accepted."
+  },
+  {
+    "title": "Human support and boundaries",
+    "document": "Northline Supply · Support policy §1",
+    "kind": "shop",
+    "keywords": "contact human help support email complaint agent account client contacter humain",
+    "text": "For order-specific problems, use the customer support link in your order confirmation email. The chatbot cannot access orders, check account details, perform refunds, or contact a human on your behalf. Never provide payment details or passwords in chat."
+  }
+]
